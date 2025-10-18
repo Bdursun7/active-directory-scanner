@@ -1,0 +1,113 @@
+# Active Directory Scanner Project - .gitignore
+
+# ===========================================
+# C# ADScanner Project
+# ===========================================
+ADScanner/bin/
+ADScanner/obj/
+ADScanner/logs/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.log
+
+# ===========================================
+# Python BackendAPI Project
+# ===========================================
+BackendAPI/__pycache__/
+BackendAPI/*.pyc
+BackendAPI/*.pyo
+BackendAPI/*.pyd
+BackendAPI/.Python
+BackendAPI/env/
+BackendAPI/venv/
+BackendAPI/.venv/
+BackendAPI/logs/
+BackendAPI/db.sqlite3
+BackendAPI/*.log
+BackendAPI/.env
+BackendAPI/.env.local
+BackendAPI/.env.development.local
+BackendAPI/.env.test.local
+BackendAPI/.env.production.local
+
+# Django specific
+BackendAPI/media/
+BackendAPI/staticfiles/
+BackendAPI/static/
+
+# ===========================================
+# React Frontend Project
+# ===========================================
+Frontend/node_modules/
+Frontend/dist/
+Frontend/build/
+Frontend/.env
+Frontend/.env.local
+Frontend/.env.development.local
+Frontend/.env.test.local
+Frontend/.env.production.local
+Frontend/logs/
+Frontend/*.log
+
+# ===========================================
+# IDE and Editor Files
+# ===========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===========================================
+# OS Generated Files
+# ===========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ===========================================
+# Log Files
+# ===========================================
+*.log
+logs/
+log/
+
+# ===========================================
+# Temporary Files
+# ===========================================
+*.tmp
+*.temp
+temp/
+tmp/
+
+# ===========================================
+# Database Files
+# ===========================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ===========================================
+# Environment Variables
+# ===========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ===========================================
+# Package Manager Files
+# ===========================================
+node_modules/
+venv/
+env/
+.venv/

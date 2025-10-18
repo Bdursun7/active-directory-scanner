@@ -1,0 +1,16 @@
+# Django Backend API Dependencies
+# Active Directory Scanner Backend API için gerekli Python paketleri
+
+# Core Django Framework
+Django==5.2.7
+djangorestframework==3.16.1
+
+# CORS (Cross-Origin Resource Sharing) Support
+django-cors-headers==4.9.0
+
+# Neo4j Database Integration
+neo4j==5.28.2
+neomodel==5.5.3
+
+# Environment Variables Support
+python-dotenv==1.1.1
